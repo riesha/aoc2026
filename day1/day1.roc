@@ -24,7 +24,7 @@ main! = |_| {
 	).to_list()
 	_ = freqs.for_each!(|line| echo!("${Str.inspect(line)}\n"))
 	echo!("freqs -> ${freqs.len().to_str()}\n")
-	_ = freqs.sort_by(|id| id.1).take_last(3).for_each!(|id| echo!("id -> ${Str.inspect(id)}\n"))
+	_ = freqs.sort_by(|id| id.1).take_last(3).for_each!(|id| echo!("id -> ${Str.inspect(id)}\n")) # take first for p2
 
 	Ok({})
 }
